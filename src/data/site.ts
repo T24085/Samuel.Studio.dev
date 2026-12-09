@@ -1,7 +1,7 @@
 export const intakeFormUrl =
   'https://docs.google.com/forms/d/e/1FAIpQLScCqxvBZ6NTmwh-qyphZyjKzdhz3-jouihSZjAXhRMkBaRpxw/viewform?usp=header';
 
-export const emailAddress = 'capture@smauel.studio';
+export const emailAddress = 'dev@allstreetlabs.com';
 
 export type SiteKey = 'samuel-studio-dev' | 'samuel-studio' | 'samuel-studio-columbia';
 
